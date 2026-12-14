@@ -6,25 +6,25 @@ cask "thv" do
     end
   end
 
-  version "0.79.1"
+  version "0.80.0"
 
   on_macos do
     on_arm do
-      sha256 "b2eaa62a0c05302444eb6252f6f605aaa6f64b857ad56fa792b57e27581b5b42"
+      sha256 "9758f3135840c16688ea059dbed843936658483546f84866449e9b3b2a9ca063"
       url "https://github.com/stacklok/toolhive/releases/download/v#{version}/toolhive_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "43c2f302920d4054daf4d56295b869592038b9746fd8de390f606b946fce0d57"
+      sha256 "dca60434cd43ac6a545a9b0913efb1ada9b62548abc03ede748ee5eaaf454121"
       url "https://github.com/stacklok/toolhive/releases/download/v#{version}/toolhive_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "87c68baea160f87815c92e506b8ee84d5ccd09ba40531efe606cf53cc4579265"
+      sha256 "83afcfc5d0fcdd2f3b2675af79f67e3d9f25f264eb797e194cef80732a854094"
       url "https://github.com/stacklok/toolhive/releases/download/v#{version}/toolhive_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4debf81b88e5920979990e73f23256c0bc3cce19e592fc08cf249c4a7c5a5db1"
+      sha256 "ef585fac8ef45e0590e941d3cc7e7f5770ba45fa986f4f9eb56a1c6f1daf2bc6"
       url "https://github.com/stacklok/toolhive/releases/download/v#{version}/toolhive_#{version}_linux_amd64.tar.gz"
     end
   end
