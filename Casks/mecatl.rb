@@ -7,25 +7,25 @@ cask "mecatl" do
     end
   end
 
-  version "0.0.60"
+  version "0.0.62"
 
   on_macos do
     on_arm do
-      sha256 "b0f17ffb3cdcd31551428df4bbc1fe86655fa9ae72e35fda8c221f43fb6d3d10"
+      sha256 "c448d8ca0e9647e11ae343de90fbaf3c1fb1508a860906c7ac2de7f5797ddea9"
       url "https://github.com/stacklok/mecatl/releases/download/v#{version}/mecatl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "58f736c9013e31bc5b8b6e2d93f9fd645a2b614e1f0dd7c128145322d0512ec7"
+      sha256 "86982a99f7a8962bde27cb71d98896f1093b5f03a3e94c8c04b5096fc10280af"
       url "https://github.com/stacklok/mecatl/releases/download/v#{version}/mecatl_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "eb11a68cdbd44cab624b557d93b4f4b9c126b8a636170690928d95451339bc4a"
+      sha256 "b610de61723c2c7bab9e65ca593cf14e51dccf15b683704e84673129e5974784"
       url "https://github.com/stacklok/mecatl/releases/download/v#{version}/mecatl_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6f98b7e9e20945c415add5d862b0cbe210e6c4fb3884370f82b0ea010c35aa68"
+      sha256 "7ebd00d5527ad7084f35c9db5b1e769187e668cf8f6d206b72dd0330cd94b7cf"
       url "https://github.com/stacklok/mecatl/releases/download/v#{version}/mecatl_#{version}_linux_amd64.tar.gz"
     end
   end
