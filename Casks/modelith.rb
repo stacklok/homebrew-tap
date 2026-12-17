@@ -6,26 +6,26 @@ cask "modelith" do
     end
   end
 
-  version "0.6.0"
+  version "0.6.1"
 
   on_macos do
     on_intel do
-      sha256 "3ffb54a9f1b29a2ee2f3099ce371b124ea7a4bcf9d600109b75748eae7ee2186"
+      sha256 "b32387b0ae45e0f0ab2c7b897ad31075adae180d9e966e66a495801776fe77f8"
       url "https://github.com/stacklok/modelith/releases/download/v#{version}/modelith_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "966eca755ebd0812f94229800e2d88d567e3bd4e4a4fb8f66ee8ba860187c6c3"
+      sha256 "880a47a83100fa3926cd54adabb0f30ddc9343c287d98a3e8581fbd84699c4fd"
       url "https://github.com/stacklok/modelith/releases/download/v#{version}/modelith_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "acae4db8f2c7d147c30985b430b43cfd8b10562a9863a1def07e4a8ffb1353f4"
+      sha256 "7781f233f59f93ec529eebf1c2c2551ddb516e211896b5e2c8b2a9a7bcb973e0"
       url "https://github.com/stacklok/modelith/releases/download/v#{version}/modelith_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "19c6ea4e64d05046e8a63d6b9af33c5ad55037fedcdab6ee16bbd12fd5697c85"
+      sha256 "b87c71f384e789e5141faef2f9d55be676d402e2c3c78fe7c284d756bc492346"
       url "https://github.com/stacklok/modelith/releases/download/v#{version}/modelith_#{version}_linux_arm64.tar.gz"
     end
   end
